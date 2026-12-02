@@ -11598,84 +11598,84 @@ Do you want me to fix this?</source>
       <translation>ファイル "%1" の書き込みに失敗しました : %2</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="343"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="352"/>
       <source>Thread switched</source>
       <translation>スレッドが切り替わりました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="365"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="374"/>
       <source>suspend</source>
       <translation>一時停止</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="365"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="374"/>
       <source>resume</source>
       <translation>再開</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="368"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="383"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="377"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="392"/>
       <source>suspended</source>
       <translation>一時停止中</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="368"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="383"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="377"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="392"/>
       <source>resumed</source>
       <translation>再開</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="531"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="540"/>
       <source>Memory dump cancelled</source>
       <translation>メモリダンプがキャンセルされました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="542"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="551"/>
       <source>Failed to read memory at %1</source>
       <translation>%1 のメモリの読み取りに失敗しました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="573"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="582"/>
       <source>Failed to read (all) memory...</source>
       <translation>(すべての)メモリの読み込みに失敗しました...</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="574"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="583"/>
       <source>%1[%2] written to "%3" !</source>
       <translation>%1[%2] を "%3" に書き込みました!</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="633"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="642"/>
       <source>System breakpoint</source>
       <translation>システム ブレークポイント</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="639"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="648"/>
       <source>Attached to process!</source>
       <translation>プロセスをアタッチしました!</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="643"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="652"/>
       <source>Attached</source>
       <translation>アタッチ済み</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="649"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="658"/>
       <source>The debuggee replaced its image with execve</source>
       <translation>デバッグ対象がイメージを execve に置き換えました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="661"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="670"/>
       <source>Detached!</source>
       <translation>切り離しました!</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="678"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="687"/>
       <source>Step</source>
       <translation>ステップ実行</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="684"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="693"/>
       <source>Paused</source>
       <translation>一時停止</translation>
     </message>

@@ -11501,84 +11501,84 @@ Do you want me to fix this?</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="343"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="352"/>
       <source>Thread switched</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="365"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="374"/>
       <source>suspend</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="365"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="374"/>
       <source>resume</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="368"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="383"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="377"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="392"/>
       <source>suspended</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="368"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="383"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="377"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="392"/>
       <source>resumed</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="531"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="540"/>
       <source>Memory dump cancelled</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="542"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="551"/>
       <source>Failed to read memory at %1</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="573"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="582"/>
       <source>Failed to read (all) memory...</source>
       <translation>Не вдалося прочитати всю пам'ять...</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="574"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="583"/>
       <source>%1[%2] written to "%3" !</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="633"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="642"/>
       <source>System breakpoint</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="639"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="648"/>
       <source>Attached to process!</source>
       <translation>Приєднатися до процесу!</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="643"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="652"/>
       <source>Attached</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="649"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="658"/>
       <source>The debuggee replaced its image with execve</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="661"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="670"/>
       <source>Detached!</source>
       <translation>Від’єднано!</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="678"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="687"/>
       <source>Step</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="684"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="693"/>
       <source>Paused</source>
       <translation>Призупинено</translation>
     </message>
