@@ -1401,34 +1401,148 @@
   <context>
     <name>BreakpointsView</name>
     <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="18"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="303"/>
+      <source>Disabled</source>
+      <translation>無効</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="19"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="301"/>
+      <source>One-time</source>
+      <translation>1回</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="19"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="301"/>
+      <source>Enabled</source>
+      <translation>有効</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="32"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="17"/>
       <source>Type</source>
       <translation>種類</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="33"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="18"/>
       <source>Address</source>
       <translation>アドレス</translation>
     </message>
     <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="19"/>
-      <source>Module/Label/Exception</source>
-      <translation>モジュール/ラベル/例外</translation>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="34"/>
+      <source>Module</source>
+      <translation>モジュール</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="35"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="20"/>
       <source>State</source>
       <translation>状態</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="36"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="21"/>
       <source>Disassembly</source>
       <translation>逆アセンブル</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="37"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="22"/>
       <source>Hits</source>
       <translation>ヒット数</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="38"/>
+      <source>Name</source>
+      <translation>名前</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="73"/>
+      <source>Follow in &amp;Disassembler</source>
+      <translation>逆アセンブルで追跡(&amp;D)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="81"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="64"/>
+      <source>&amp;Remove</source>
+      <translation>削除(&amp;R)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="86"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="98"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="65"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="73"/>
+      <source>Disable</source>
+      <translation>無効</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="103"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="78"/>
+      <source>Enable</source>
+      <translation>有効</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="108"/>
+      <source>Set &amp;Name</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="116"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="83"/>
+      <source>Reset hit count</source>
+      <translation>ヒット数をリセット</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="135"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="96"/>
+      <source>Enable all (%1)</source>
+      <translation>すべての (%1) を有効にする</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="148"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="104"/>
+      <source>Disable all (%1)</source>
+      <translation>すべての (%1) を無効にする</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="161"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="112"/>
+      <source>Remove all (%1)</source>
+      <translation>すべての (%1) を削除</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="169"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="128"/>
+      <source>&amp;Copy</source>
+      <translation>コピー(&amp;C)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="537"/>
+      <source>Breakpoint name - %1</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="606"/>
+      <source>Failed to read: %1</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="726"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.h" line="97"/>
+      <source>Software</source>
+      <translation>ソフトウェア</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="728"/>
+      <source>Unknown</source>
+      <translation>不明</translation>
+    </message>
+    <message>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="19"/>
+      <source>Module/Label/Exception</source>
+      <translation>モジュール/ラベル/例外</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="23"/>
@@ -1441,45 +1555,9 @@
       <translation>ブレークポイントを追跡</translation>
     </message>
     <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="64"/>
-      <source>&amp;Remove</source>
-      <translation>削除(&amp;R)</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="65"/>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="73"/>
-      <source>Disable</source>
-      <translation>無効</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="78"/>
-      <source>Enable</source>
-      <translation>有効</translation>
-    </message>
-    <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="82"/>
       <source>&amp;Edit</source>
       <translation>編集(&amp;E)</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="83"/>
-      <source>Reset hit count</source>
-      <translation>ヒット数をリセット</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="96"/>
-      <source>Enable all (%1)</source>
-      <translation>すべての (%1) を有効にする</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="104"/>
-      <source>Disable all (%1)</source>
-      <translation>すべての (%1) を無効にする</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="112"/>
-      <source>Remove all (%1)</source>
-      <translation>すべての (%1) を削除</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="117"/>
@@ -1502,29 +1580,9 @@
       <translation>ブレークポイントの条件を貼り付け</translation>
     </message>
     <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="128"/>
-      <source>&amp;Copy</source>
-      <translation>コピー(&amp;C)</translation>
-    </message>
-    <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="299"/>
       <source>Inactive</source>
       <translation>非アクティブ</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="301"/>
-      <source>One-time</source>
-      <translation>1回</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="301"/>
-      <source>Enabled</source>
-      <translation>有効</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="303"/>
-      <source>Disabled</source>
-      <translation>無効</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="378"/>
@@ -1656,11 +1714,6 @@
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="779"/>
       <source>Example: EXCEPTION_ACCESS_VIOLATION</source>
       <translation>例 : EXCEPTION_ACCESS_VIOLATION</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/BreakpointsView.h" line="97"/>
-      <source>Software</source>
-      <translation>ソフトウェア</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.h" line="99"/>
@@ -11593,89 +11646,111 @@ Do you want me to fix this?</source>
   <context>
     <name>DbgAdapter</name>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="20"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="22"/>
       <source>Failed to write file "%1": %2</source>
       <translation>ファイル "%1" の書き込みに失敗しました : %2</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="317"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="434"/>
+      <source>enable</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="434"/>
+      <source>disable</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="439"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="497"/>
+      <source>enabled</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="439"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="497"/>
+      <source>disabled</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="575"/>
       <source>Thread switched</source>
       <translation>スレッドが切り替わりました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="339"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="597"/>
       <source>suspend</source>
       <translation>一時停止</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="339"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="597"/>
       <source>resume</source>
       <translation>再開</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="342"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="357"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="600"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="615"/>
       <source>suspended</source>
       <translation>一時停止中</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="342"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="357"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="600"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="615"/>
       <source>resumed</source>
       <translation>再開</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="508"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="817"/>
       <source>Memory dump cancelled</source>
       <translation>メモリダンプがキャンセルされました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="519"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="828"/>
       <source>Failed to read memory at %1</source>
       <translation>%1 のメモリの読み取りに失敗しました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="550"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="859"/>
       <source>Failed to read (all) memory...</source>
       <translation>(すべての)メモリの読み込みに失敗しました...</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="551"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="860"/>
       <source>%1[%2] written to "%3" !</source>
       <translation>%1[%2] を "%3" に書き込みました!</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="609"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="923"/>
       <source>System breakpoint</source>
       <translation>システム ブレークポイント</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="615"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="929"/>
       <source>Attached to process!</source>
       <translation>プロセスをアタッチしました!</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="618"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="932"/>
       <source>Attached</source>
       <translation>アタッチ済み</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="624"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="949"/>
       <source>The debuggee replaced its image with execve</source>
       <translation>デバッグ対象がイメージを execve に置き換えました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="636"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="965"/>
       <source>Detached!</source>
       <translation>切り離しました!</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="653"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="994"/>
       <source>Step</source>
       <translation>ステップ実行</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="659"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="1000"/>
       <source>Paused</source>
       <translation>一時停止</translation>
     </message>
@@ -12593,6 +12668,41 @@ Do you want to continue rendering this graph?</source>
       <translation>キャンセル(&amp;C)</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="17"/>
+      <source>Go to Expression</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="26"/>
+      <source>Hex address or register expression (e.g. rip, rsp+8, 0x401000)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="112"/>
+      <source>&lt;font color='#FF5555'&gt;&lt;b&gt;Not debugging...&lt;/b&gt;&lt;/font&gt;</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="119"/>
+      <source>Enter a hex address or register expression (e.g. &lt;code&gt;rip&lt;/code&gt;, &lt;code&gt;rsp+8&lt;/code&gt;).</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="131"/>
+      <source>&lt;font color='#FF5555'&gt;&lt;b&gt;Invalid expression...&lt;/b&gt;&lt;/font&gt;</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="139"/>
+      <source>&lt;font color='#FF5555'&gt;&lt;b&gt;Invalid memory address: &lt;/b&gt;&lt;/font&gt;%1</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="149"/>
+      <source>&lt;font color='#00DD00'&gt;&lt;b&gt;Correct expression! -&amp;gt; &lt;/b&gt;&lt;/font&gt;%1</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
       <location filename="src/cross/hex_viewer/GotoDialog.cpp" line="9"/>
       <location filename="src/cross/minidump/GotoDialog.cpp" line="9"/>
       <source>Address:</source>
@@ -13507,7 +13617,7 @@ Do you want to continue rendering this graph?</source>
       <location filename="src/cross/minidump/MainWindow.ui" line="38"/>
       <location filename="src/cross/remote_table/MainWindow.ui" line="38"/>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="34"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="60"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="349"/>
       <source>&amp;File</source>
       <translation>ファイル(&amp;F)</translation>
     </message>
@@ -13548,13 +13658,13 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="75"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="70"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="356"/>
       <source>&amp;View</source>
       <translation>表示(&amp;V)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="109"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="92"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="383"/>
       <source>&amp;Debug</source>
       <translation>デバッグ(&amp;D)</translation>
     </message>
@@ -13565,6 +13675,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="153"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="401"/>
       <source>&amp;Help</source>
       <translation>ヘルプ(&amp;H)</translation>
     </message>
@@ -13578,7 +13689,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="178"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="102"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="397"/>
       <source>&amp;Options</source>
       <translation>オプション(&amp;O)</translation>
     </message>
@@ -13625,7 +13736,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="334"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="68"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="354"/>
       <source>E&amp;xit</source>
       <translation>終了(&amp;X)</translation>
     </message>
@@ -13636,7 +13747,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="346"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="93"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="311"/>
       <source>&amp;Run</source>
       <translation>実行(&amp;R)</translation>
     </message>
@@ -13647,6 +13758,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="358"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="316"/>
       <source>&amp;Pause</source>
       <translation>一時停止(&amp;P)</translation>
     </message>
@@ -13667,6 +13779,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="382"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="306"/>
       <source>&amp;Close</source>
       <translation>閉じる(&amp;C)</translation>
     </message>
@@ -13717,7 +13830,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="442"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="81"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="372"/>
       <source>&amp;Memory Map</source>
       <translation>メモリ マップ(&amp;M)</translation>
     </message>
@@ -13738,6 +13851,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="466"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="402"/>
       <source>&amp;About</source>
       <translation>x64dbg について(&amp;A)</translation>
     </message>
@@ -13753,6 +13867,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="487"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="367"/>
       <source>&amp;Breakpoints</source>
       <translation>ブレークポイント(&amp;B)</translation>
     </message>
@@ -13824,13 +13939,13 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="571"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="71"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="357"/>
       <source>&amp;CPU</source>
       <translation>CPU(&amp;C)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="574"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="305"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="435"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="204"/>
       <source>CPU</source>
       <translation>CPU</translation>
@@ -13873,14 +13988,14 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="616"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="86"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="377"/>
       <source>&amp;Threads</source>
       <translation>スレッド(&amp;T)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="619"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="341"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="342"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="469"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="470"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="220"/>
       <source>Threads</source>
       <translation>スレッド</translation>
@@ -13892,7 +14007,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="631"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="103"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="398"/>
       <source>&amp;Preferences</source>
       <translation>環境設定(&amp;P)</translation>
     </message>
@@ -14010,7 +14125,6 @@ Do you want to continue rendering this graph?</source>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="763"/>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="766"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="339"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="188"/>
       <source>Call Stack</source>
       <translation>コールスタック</translation>
@@ -14664,212 +14778,266 @@ Do you want to continue rendering this graph?</source>
       <translation>リリースノート</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="61"/>
-      <source>&amp;Open...</source>
-      <translation>開く(&amp;O)...</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="63"/>
-      <source>&amp;Attach...</source>
-      <translation>アタッチ(&amp;A)…</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="65"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="160"/>
-      <source>&amp;Detach</source>
-      <translation>切り離す(&amp;D)</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="76"/>
-      <source>&amp;Log</source>
-      <translation>ログ(&amp;L)</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="97"/>
-      <source>Toggle &amp;Breakpoint</source>
-      <translation>ブレークポイントの切り替え(&amp;B)</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="106"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="93"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="477"/>
       <source>Ready</source>
       <translation>待機中</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="135"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="145"/>
       <source>[x64dbg] Still releasing the previous debuggee, try again in a moment</source>
       <translation>[x64dbg] まだ以前のデバッグ対象をリリース中です。しばらくしてからもう一度試してください</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="153"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="163"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="801"/>
       <source>Remember my choice</source>
       <translation>この選択肢を記憶する</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="156"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="166"/>
       <source>Already debugging</source>
       <translation>既にデバッグ中</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="157"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="167"/>
       <source>You are already debugging a process. What would you like to do with the current process?</source>
       <translation>既にプロセスをデバッグ中です。現在のプロセスに対してどのような操作を行いますか？</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="159"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="169"/>
       <source>&amp;Terminate</source>
       <translation>強制終了(&amp;T)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="161"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="170"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="297"/>
+      <source>&amp;Detach</source>
+      <translation>切り離す(&amp;D)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="171"/>
       <source>&amp;Cancel</source>
       <translation>キャンセル(&amp;C)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="232"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="242"/>
       <source>[x64dbg] The debug thread is still releasing the debuggee</source>
       <translation>[x64dbg] デバッグスレッドはまだデバッグ対象をリリース中です</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="262"/>
-      <source>Main Toolbar</source>
-      <translation>メインツールバー</translation>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="288"/>
+      <source>&amp;Open...</source>
+      <translation>開く(&amp;O)...</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="269"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="290"/>
       <source>Open (Ctrl+O)</source>
       <translation>開く (Ctrl+O)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="272"/>
-      <source>Restart</source>
-      <translation>再起動</translation>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="293"/>
+      <source>&amp;Attach...</source>
+      <translation>アタッチ(&amp;A)…</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="276"/>
-      <source>Close</source>
-      <translation>閉じる</translation>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="301"/>
+      <source>&amp;Restart</source>
+      <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="282"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="303"/>
+      <source>Restart (Ctrl+F2)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="308"/>
+      <source>Close (Alt+F2)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="313"/>
       <source>Run (F9)</source>
       <translation>実行 (F9)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="285"/>
-      <source>Pause</source>
-      <translation>一時停止</translation>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="318"/>
+      <source>Pause (F12)</source>
+      <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="290"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="321"/>
+      <source>Step &amp;Into</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="323"/>
       <source>Step Into (F7)</source>
       <translation>ステップイン (F7)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="294"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="326"/>
+      <source>Step &amp;Over</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="328"/>
       <source>Step Over (F8)</source>
       <translation>ステップオーバー (F8)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="308"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="310"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="331"/>
+      <source>Toggle &amp;Breakpoint</source>
+      <translation>ブレークポイントの切り替え(&amp;B)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="336"/>
+      <source>&amp;Go to Expression...</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="341"/>
+      <source>Go to &amp;Origin (RIP)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="362"/>
+      <source>&amp;Log</source>
+      <translation>ログ(&amp;L)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="404"/>
+      <source>&amp;Release Notes</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="406"/>
+      <source>About &amp;Qt</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="411"/>
+      <source>Main Toolbar</source>
+      <translation>メインツールバー</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="438"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="440"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="155"/>
       <source>Log</source>
       <translation>ログ</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="320"/>
-      <source>Breakpoints view - not yet implemented</source>
-      <translation>ブレークポイントビュー - まだ実装されていません</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="320"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="443"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="444"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="174"/>
       <source>Breakpoints</source>
       <translation>ブレークポイント</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="322"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="323"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="451"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="452"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="182"/>
       <source>Memory Map</source>
       <translation>メモリ マップ</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="339"/>
-      <source>Call stack view - not yet implemented</source>
-      <translation>コールスタックビュー - まだ実装されていません</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="351"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="479"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="2023"/>
       <source>Disassembly</source>
       <translation>逆アセンブル</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="353"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="481"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="2026"/>
       <source>Dump</source>
       <translation>ダンプ</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="355"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="483"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="2029"/>
       <source>Stack</source>
       <translation>スタック</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="369"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="497"/>
       <source>Hex</source>
       <translation>Hex</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="377"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="505"/>
       <source>ASCII</source>
       <translation>ASCII</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="440"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="609"/>
       <source>Open ELF Binary</source>
       <translation>ELF バイナリを開く</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="440"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="609"/>
       <source>All Files (*)</source>
       <translation>すべてのファイル (*)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="475"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="637"/>
+      <source>Stopped</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="652"/>
+      <source>PID %1</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="663"/>
       <source>Not debugging anything</source>
       <translation>何もデバッグしていません</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="493"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="690"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="797"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="811"/>
       <source>Running</source>
       <translation>実行中</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="508"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="707"/>
       <source>Process terminated by signal %1</source>
-      <translation type="unfinished"/>
+      <translation>プロセスはシグナル %1 によって終了しました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="511"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="710"/>
       <source>Process exited with code %1</source>
-      <translation type="unfinished"/>
+      <translation>プロセスはコード %1 で終了しました</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="516"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="715"/>
       <source>Detached</source>
       <translation>デタッチ済み</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="543"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="774"/>
       <source>Cannot start debugging</source>
       <translation>デバッグを開始できません</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="841"/>
+      <source>Enter expression to follow in Dump...</source>
+      <translation>ダンプ画面で追跡する式を入力...</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="846"/>
+      <source>Enter expression to follow in Stack...</source>
+      <translation>スタック画面で追跡する式を入力...</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="851"/>
+      <source>Enter expression to follow...</source>
+      <translation>追跡するアドレスの式を入力...</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="921"/>
       <location filename="src/cross/hex_viewer/MainWindow.cpp" line="46"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1237"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1298"/>
@@ -14877,6 +15045,22 @@ Do you want to continue rendering this graph?</source>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="2368"/>
       <source>Error</source>
       <translation>エラー</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="922"/>
+      <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1238"/>
+      <source>Release notes are not available, see &lt;a href="%1"&gt;%2&lt;/a&gt; for the latest updates.</source>
+      <translation>リリースノートは利用できません。最新のアップデートについては、 &lt;a href="%1"&gt;%2&lt;/a&gt; を参照してください。</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="965"/>
+      <source>&lt;p&gt;&lt;b&gt;Website:&lt;/b&gt;&lt;br&gt;&lt;a href="https://x64dbg.com"&gt;https://x64dbg.com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Version:&lt;/b&gt;&lt;br&gt;%1&lt;/p&gt;&lt;p&gt;&lt;b&gt;Icons:&lt;/b&gt;&lt;br&gt;&lt;a href="https://p.yusukekamiyamane.com"&gt;Yusuke Kamiyamane&lt;/a&gt;&lt;br&gt;&lt;a href="https://github.com/mrfearless"&gt;mrfearless&lt;/a&gt;&lt;/p&gt;</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="974"/>
+      <source>About x64dbg</source>
+      <translation>X64dbg について</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="84"/>
@@ -14988,11 +15172,6 @@ Do you want to continue rendering this graph?</source>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1075"/>
       <source>You are running x64dbg on an unsupported operating system version. &lt;b&gt;Future updates will completely stop running on this system.&lt;/b&gt;&lt;br&gt;&lt;br&gt;For more information, see the official &lt;a href="%1"&gt;announcement&lt;/a&gt;.</source>
       <translation>サポートされていないオペレーティング システム バージョンで x64dbg を実行しています。&lt;b&gt;今後のアップデートは、このシステムでは完全に実行されなくなります。&lt;/b&gt;&lt;br&gt;&lt;br&gt;詳細については、公式の &lt;a href="%1"&gt;アナウンス&lt;/a&gt;を参照してください。</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1238"/>
-      <source>Release notes are not available, see &lt;a href="%1"&gt;%2&lt;/a&gt; for the latest updates.</source>
-      <translation>リリースノートは利用できません。最新のアップデートについては、 &lt;a href="%1"&gt;%2&lt;/a&gt; を参照してください。</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1298"/>
@@ -17179,7 +17358,7 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     <name>SettingsDialog</name>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.ui" line="20"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="62"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="63"/>
       <source>Preferences</source>
       <translation>環境設定</translation>
     </message>
@@ -17486,7 +17665,7 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.ui" line="624"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="695"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="696"/>
       <source>Do not break</source>
       <translation>ブレークしない</translation>
     </message>
@@ -17527,7 +17706,7 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.ui" line="704"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="177"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="178"/>
       <source>Tab between mnemonic and arguments</source>
       <translation>ニーモニックと引数の間にタブを表示する</translation>
     </message>
@@ -17568,7 +17747,7 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.ui" line="760"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="201"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="202"/>
       <source>Permanent highlighting mode</source>
       <translation>常に強調表示モード</translation>
     </message>
@@ -17788,242 +17967,242 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
       <translation>キャンセル</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="68"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="69"/>
       <source>Signals</source>
-      <translation type="unfinished"/>
+      <translation>シグナル</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="69"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="70"/>
       <source>Disassembler</source>
       <translation>逆アセンブル</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="70"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="71"/>
       <source>General</source>
-      <translation type="unfinished"/>
+      <translation>全般</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="112"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="113"/>
       <source>Filter by number, name, or description...</source>
-      <translation type="unfinished"/>
+      <translation>番号、名前、または説明で絞り込み...</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="117"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="118"/>
       <source>Modified only</source>
-      <translation type="unfinished"/>
+      <translation>変更済みのみ</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="120"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="523"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="121"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="524"/>
       <source>Last signal</source>
-      <translation type="unfinished"/>
+      <translation>最後のシグナル</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="124"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="125"/>
       <source>Reset defaults</source>
-      <translation type="unfinished"/>
+      <translation>既定値に戻す</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="134"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
       <source>#</source>
-      <translation type="unfinished"/>
+      <translation>#</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="134"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
       <source>Signal</source>
-      <translation type="unfinished"/>
+      <translation>シグナル</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="134"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
       <source>Description</source>
       <translation>説明</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="134"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="694"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="695"/>
       <source>Break</source>
-      <translation type="unfinished"/>
+      <translation>中断</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="134"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="697"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="698"/>
       <source>Log</source>
       <translation>ログ</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="134"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
       <source>Pass</source>
-      <translation type="unfinished"/>
+      <translation>渡す</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="156"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="157"/>
       <source>Synchronous faults (SIGSEGV, SIGBUS, SIGILL, SIGFPE) are still passed to the debuggee when Break is unchecked.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="173"/>
-      <source>Formatting</source>
-      <translation type="unfinished"/>
+      <translation>同期フォールト (SIGSEGV, SIGBUS, SIGILL, SIGFPE) は、「中断」がオフでもデバッギに渡されます。</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="174"/>
-      <source>Uppercase disassembly</source>
-      <translation type="unfinished"/>
+      <source>Formatting</source>
+      <translation>書式</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="175"/>
-      <source>Spaces after argument commas</source>
-      <translation type="unfinished"/>
+      <source>Uppercase disassembly</source>
+      <translation>逆アセンブルを大文字で表示</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="176"/>
-      <source>Spaces inside memory brackets</source>
-      <translation type="unfinished"/>
+      <source>Spaces after argument commas</source>
+      <translation>引数のカンマの後にスペースを入れる</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="178"/>
-      <source>Hide pointer sizes (qword ptr, etc.)</source>
-      <translation type="unfinished"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="177"/>
+      <source>Spaces inside memory brackets</source>
+      <translation>メモリ括弧の内側にスペースを入れる</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="179"/>
-      <source>Hide default segment prefixes</source>
-      <translation type="unfinished"/>
+      <source>Hide pointer sizes (qword ptr, etc.)</source>
+      <translation>ポインタサイズを隠す (qword ptr など)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="182"/>
-      <source>None (FF)</source>
-      <translation type="unfinished"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="180"/>
+      <source>Hide default segment prefixes</source>
+      <translation>既定のセグメントプレフィックスを隠す</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="183"/>
-      <source>C (0xFF)</source>
-      <translation type="unfinished"/>
+      <source>None (FF)</source>
+      <translation>なし (FF)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="184"/>
+      <source>C (0xFF)</source>
+      <translation>C (0xFF)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="185"/>
       <source>MASM (FFh)</source>
-      <translation type="unfinished"/>
+      <translation>MASM (FFh)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="188"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="189"/>
       <source>Value notation:</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="199"/>
-      <source>Interaction</source>
-      <translation type="unfinished"/>
+      <translation>値の表記:</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="200"/>
+      <source>Interaction</source>
+      <translation>操作</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="201"/>
       <source>Do not highlight operands</source>
-      <translation type="unfinished"/>
+      <translation>オペランドを強調表示しない</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="202"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="203"/>
       <source>Disable branch disassembly preview popup</source>
-      <translation type="unfinished"/>
+      <translation>分岐先の逆アセンブルプレビューポップアップを無効にする</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="232"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="233"/>
       <source>Session</source>
-      <translation type="unfinished"/>
+      <translation>セッション</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="234"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="235"/>
       <source>Ask whether to terminate or detach when switching or closing a debuggee</source>
-      <translation type="unfinished"/>
+      <translation>デバッギを切り替えるときまたは閉じるときに、終了するかデタッチするかを確認する</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="236"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="237"/>
       <source>Detach instead of terminating launched processes when confirmation is disabled</source>
-      <translation type="unfinished"/>
+      <translation>確認が無効のとき、起動したプロセスを終了せずにデタッチする</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="248"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="249"/>
       <source>Memory Map</source>
       <translation>メモリ マップ</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="249"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="250"/>
       <source>Show region view instead of section view</source>
-      <translation type="unfinished"/>
+      <translation>セクションビューの代わりにリージョンビューを表示する</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="255"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="256"/>
       <source>Settings File</source>
-      <translation type="unfinished"/>
+      <translation>設定ファイル</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="259"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="260"/>
       <source>INI path:</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="388"/>
-      <source>Cannot save settings</source>
-      <translation type="unfinished"/>
+      <translation>INI のパス:</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="389"/>
-      <source>Failed to write settings to "%1".</source>
-      <translation type="unfinished"/>
+      <source>Cannot save settings</source>
+      <translation>設定を保存できません</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="401"/>
-      <source>Cannot be caught, blocked, or filtered by the debugger</source>
-      <translation type="unfinished"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="390"/>
+      <source>Failed to write settings to "%1".</source>
+      <translation>設定を "%1" に書き込めませんでした。</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="402"/>
+      <source>Cannot be caught, blocked, or filtered by the debugger</source>
+      <translation>デバッガによる捕捉、ブロック、フィルターはできません</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="403"/>
       <source>When Break is unchecked, hardware faults are still passed to the debuggee</source>
-      <translation type="unfinished"/>
+      <translation>「中断」がオフでも、ハードウェアフォールトはデバッギに渡されます</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="488"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="489"/>
       <source>All signals are using default filters.</source>
-      <translation type="unfinished"/>
+      <translation>すべてのシグナルが既定のフィルターを使用しています。</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="490"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="491"/>
       <source>%1 signal(s) modified from defaults. Right-click selected rows for bulk changes.</source>
-      <translation type="unfinished"/>
+      <translation>%1 個のシグナルが既定値から変更されています。選択した行を右クリックすると一括で変更できます。</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="523"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="524"/>
       <source>Last: %1</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="526"/>
-      <source>Jump to the last signal that stopped the debugger (%1)</source>
-      <translation type="unfinished"/>
+      <translation>最後 : %1</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="527"/>
+      <source>Jump to the last signal that stopped the debugger (%1)</source>
+      <translation>デバッガを停止させた最後のシグナルへジャンプ (%1)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="528"/>
       <source>No signal has stopped the debugger yet</source>
-      <translation type="unfinished"/>
+      <translation>デバッガを停止させたシグナルはまだありません</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="698"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="699"/>
       <source>Do not log</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="700"/>
-      <source>Pass to debuggee</source>
-      <translation type="unfinished"/>
+      <translation>ログに記録しない</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="701"/>
-      <source>Swallow (handled by debugger)</source>
-      <translation type="unfinished"/>
+      <source>Pass to debuggee</source>
+      <translation>デバッギに渡す</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="703"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="702"/>
+      <source>Swallow (handled by debugger)</source>
+      <translation>破棄 (デバッガが処理)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="704"/>
       <source>Reset selected to defaults</source>
-      <translation type="unfinished"/>
+      <translation>選択項目を既定値に戻す</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.cpp" line="345"/>
