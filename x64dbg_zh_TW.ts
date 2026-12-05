@@ -1400,143 +1400,129 @@
   <context>
     <name>BreakpointsView</name>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="18"/>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="303"/>
-      <source>Disabled</source>
-      <translation>已停用</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="19"/>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="301"/>
-      <source>One-time</source>
-      <translation>一次性</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="19"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="17"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="301"/>
       <source>Enabled</source>
       <translation>已啟用</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="32"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="17"/>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="303"/>
+      <source>Disabled</source>
+      <translation>已停用</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="43"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="17"/>
       <source>Type</source>
       <translation>類型</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="33"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="44"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="18"/>
       <source>Address</source>
       <translation>位址</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="34"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="45"/>
       <source>Module</source>
       <translation>模組</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="35"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="46"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="20"/>
       <source>State</source>
       <translation>狀態</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="36"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="47"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="21"/>
       <source>Disassembly</source>
       <translation>反組譯</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="37"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="48"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="22"/>
       <source>Hits</source>
       <translation>命中</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="38"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="49"/>
       <source>Name</source>
       <translation>名稱</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="73"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="84"/>
       <source>Follow in &amp;Disassembler</source>
       <translation>在反組譯視窗中跟隨(&amp;D)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="81"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="92"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="64"/>
       <source>&amp;Remove</source>
       <translation>移除(&amp;R)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="86"/>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="98"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="97"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="109"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="65"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="73"/>
       <source>Disable</source>
       <translation>停用</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="103"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="114"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="78"/>
       <source>Enable</source>
       <translation>啟用</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="108"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="119"/>
       <source>Set &amp;Name</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="116"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="127"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="83"/>
       <source>Reset hit count</source>
       <translation>重置執行次數</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="135"/>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="96"/>
-      <source>Enable all (%1)</source>
-      <translation>啟用所有 (%1)</translation>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="137"/>
+      <source>Enable all (Software)</source>
+      <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="148"/>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="104"/>
-      <source>Disable all (%1)</source>
-      <translation>禁用所有 (%1)</translation>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="143"/>
+      <source>Disable all (Software)</source>
+      <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="161"/>
-      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="112"/>
-      <source>Remove all (%1)</source>
-      <translation>刪除所有 (%1)</translation>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="149"/>
+      <source>Remove all (Software)</source>
+      <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="169"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="159"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="128"/>
       <source>&amp;Copy</source>
       <translation>複製(&amp;C)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="537"/>
-      <source>Breakpoint name - %1</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="606"/>
-      <source>Failed to read: %1</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="726"/>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="299"/>
       <location filename="src/gui/Src/Gui/BreakpointsView.h" line="97"/>
       <source>Software</source>
       <translation>軟體</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="728"/>
-      <source>Unknown</source>
-      <translation>未知</translation>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="483"/>
+      <source>Breakpoint name - %1</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="531"/>
+      <source>Failed to read: %1</source>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="19"/>
@@ -1557,6 +1543,21 @@
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="82"/>
       <source>&amp;Edit</source>
       <translation>編輯(&amp;E)</translation>
+    </message>
+    <message>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="96"/>
+      <source>Enable all (%1)</source>
+      <translation>啟用所有 (%1)</translation>
+    </message>
+    <message>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="104"/>
+      <source>Disable all (%1)</source>
+      <translation>禁用所有 (%1)</translation>
+    </message>
+    <message>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="112"/>
+      <source>Remove all (%1)</source>
+      <translation>刪除所有 (%1)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="117"/>
@@ -1582,6 +1583,11 @@
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="299"/>
       <source>Inactive</source>
       <translation>停用</translation>
+    </message>
+    <message>
+      <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="301"/>
+      <source>One-time</source>
+      <translation>一次性</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/BreakpointsView.cpp" line="378"/>
@@ -3498,82 +3504,82 @@
   <context>
     <name>CPUStack</name>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="63"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="88"/>
       <location filename="src/gui/Src/Gui/CPUStack.cpp" line="42"/>
       <source>Comments</source>
       <translation>註解</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="70"/>
-      <location filename="src/gui/Src/Gui/CPUStack.cpp" line="92"/>
-      <source>Align Stack Pointer</source>
-      <translation>對齊 Stack Pointer</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="71"/>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="230"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="176"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="242"/>
       <location filename="src/gui/Src/Gui/CPUStack.cpp" line="98"/>
       <location filename="src/gui/Src/Gui/CPUStack.cpp" line="930"/>
       <source>Modify</source>
       <translation>修改</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="75"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="237"/>
+      <location filename="src/gui/Src/Gui/CPUStack.cpp" line="92"/>
+      <source>Align Stack Pointer</source>
+      <translation>對齊 Stack Pointer</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="246"/>
       <source>Go to RSP</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="76"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="251"/>
       <source>Go to RBP</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="80"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="259"/>
       <source>Follow in Disassembly</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="81"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="260"/>
       <source>Follow in Memory Map</source>
       <translation>在記憶體映射中跟隨</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="83"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="266"/>
       <location filename="src/gui/Src/Gui/CPUStack.cpp" line="112"/>
       <location filename="src/gui/Src/Gui/CPUStack.cpp" line="137"/>
       <source>&amp;Copy</source>
       <translation>複製(&amp;C)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="84"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="267"/>
       <source>&amp;Selection</source>
       <translation>到剪貼簿(&amp;S)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="85"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="268"/>
       <source>&amp;Address</source>
       <translation>&amp;位址</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="86"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="269"/>
       <location filename="src/gui/Src/Gui/CPUStack.cpp" line="131"/>
       <source>&amp;QWORD</source>
       <translation>&amp;QWORD</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="86"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="269"/>
       <location filename="src/gui/Src/Gui/CPUStack.cpp" line="131"/>
       <source>&amp;DWORD</source>
       <translation>&amp;DWORD</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="88"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="270"/>
       <location filename="src/gui/Src/Gui/CPUStack.cpp" line="135"/>
       <source>&amp;Comments</source>
       <translation>註解(&amp;C)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="92"/>
+      <location filename="src/cross/debugger/gui/CPUStack.cpp" line="274"/>
       <source>Freeze Stack</source>
       <translation type="unfinished"/>
     </message>
@@ -4457,7 +4463,6 @@
   <context>
     <name>Configuration</name>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="458"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="459"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="460"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="461"/>
@@ -4468,6 +4473,7 @@
       <location filename="src/cross/widgets/Configuration.cpp" line="466"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="467"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="468"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="469"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="390"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="391"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="392"/>
@@ -4483,73 +4489,72 @@
       <translation>檔案</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="458"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="459"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="390"/>
       <source>Open</source>
       <translation>開啟</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="459"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="460"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="391"/>
       <source>Attach</source>
       <translation>附加</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="460"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="461"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="392"/>
       <source>Detach</source>
       <translation>分離</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="461"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="462"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="393"/>
       <source>Save database</source>
       <translation>保存資料庫</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="462"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="463"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="394"/>
       <source>Restore backup database</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="463"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="464"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="395"/>
       <source>Reload database</source>
       <translation>重新載入資料庫</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="464"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="465"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="396"/>
       <source>Clear database</source>
       <translation>清除資料庫</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="465"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="466"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="397"/>
       <source>Import database</source>
       <translation>匯入資料庫</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="466"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="467"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="398"/>
       <source>Export database</source>
       <translation>匯出資料庫</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="467"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="468"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="399"/>
       <source>Restart as Admin</source>
       <translation>以管理員身份重新執行</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="468"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="469"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="400"/>
       <source>Exit</source>
       <translation>結束</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="470"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="471"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="472"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="473"/>
@@ -4575,6 +4580,7 @@
       <location filename="src/cross/widgets/Configuration.cpp" line="493"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="494"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="495"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="496"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="402"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="403"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="404"/>
@@ -4605,128 +4611,127 @@
       <translation>檢視</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="470"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="471"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="402"/>
       <source>CPU</source>
       <translation>CPU</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="471"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="472"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="403"/>
       <source>Log</source>
       <translation>日誌</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="472"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="473"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="404"/>
       <source>Breakpoints</source>
       <translation>中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="473"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="474"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="405"/>
       <source>Memory Map</source>
       <translation>記憶體映射</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="474"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="475"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="406"/>
       <source>Call Stack</source>
       <translation>呼叫堆疊</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="475"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="476"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="407"/>
       <source>Notes</source>
       <translation>筆記</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="476"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="477"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="408"/>
       <source>SEH</source>
       <translation>SEH</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="477"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="478"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="409"/>
       <source>Script</source>
       <translation>腳本</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="478"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="479"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="410"/>
       <source>Symbol Info</source>
       <translation>符號資訊</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="479"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="480"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="411"/>
       <source>Modules</source>
       <translation>模組</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="480"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="481"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="412"/>
       <source>Source</source>
       <translation>原始碼</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="481"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="482"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="413"/>
       <source>References</source>
       <translation>引用</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="482"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="483"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="414"/>
       <source>Threads</source>
       <translation>執行緒</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="483"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="484"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="415"/>
       <source>Patches</source>
       <translation>修補程式</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="484"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="485"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="416"/>
       <source>Comments</source>
       <translation>註解</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="485"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="486"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="417"/>
       <source>Labels</source>
       <translation>標籤</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="486"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="487"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="418"/>
       <source>Bookmarks</source>
       <translation>書籤</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="487"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="488"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="419"/>
       <source>Functions</source>
       <translation>函數</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="488"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="489"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="420"/>
       <source>Variables</source>
       <translation>變數</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="489"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="490"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="421"/>
       <source>Handles</source>
       <translation>Handles</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="490"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="666"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="491"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="667"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="668"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="669"/>
@@ -4734,6 +4739,7 @@
       <location filename="src/cross/widgets/Configuration.cpp" line="671"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="672"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="673"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="674"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="422"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="606"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="607"/>
@@ -4747,37 +4753,36 @@
       <translation>圖形</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="491"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="492"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="423"/>
       <source>Previous Tab</source>
       <translation>前一個分頁</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="492"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="493"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="424"/>
       <source>Next Tab</source>
       <translation>下一個分頁</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="493"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="494"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="425"/>
       <source>Previous View</source>
       <translation>前一個視圖</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="494"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="495"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="426"/>
       <source>Next View</source>
       <translation>後一個視圖</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="495"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="496"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="427"/>
       <source>Hide Tab</source>
       <translation>隱藏分頁欄</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="497"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="498"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="499"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="500"/>
@@ -4810,6 +4815,7 @@
       <location filename="src/cross/widgets/Configuration.cpp" line="527"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="528"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="529"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="530"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="429"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="430"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="431"/>
@@ -4846,240 +4852,240 @@
       <translation>除錯</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="497"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="498"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="429"/>
       <source>Run</source>
       <translation>執行</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="498"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="499"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="430"/>
       <source>Run (pass exception)</source>
       <translation>執行 (拋出例外)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="499"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="500"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="431"/>
       <source>Run (swallow exception)</source>
       <translation>執行 (忽略例外)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="500"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="501"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="432"/>
       <source>Run until selection</source>
       <translation>執行到選取處</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="501"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="502"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="433"/>
       <source>Run until expression</source>
       <translation>執行到運算式</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="502"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="503"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="434"/>
       <source>Pause</source>
       <translation>暫停</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="503"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="504"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="435"/>
       <source>Restart</source>
       <translation>重新啟動</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="504"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="505"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="436"/>
       <source>Close</source>
       <translation>關閉</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="505"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="506"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="437"/>
       <source>Step into</source>
       <translation>單步步入</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="506"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="507"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="438"/>
       <source>Step into (pass exception)</source>
       <translation>單步步入 (拋出例外)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="507"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="508"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="439"/>
       <source>Step into (swallow exception)</source>
       <translation>單步步入 (忽略例外)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="508"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="509"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="440"/>
       <source>Step into (source)</source>
       <translation>單步步入 (source)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="509"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="510"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="441"/>
       <source>Step over</source>
       <translation>單步步過</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="510"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="511"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="442"/>
       <source>Step over (pass exception)</source>
       <translation>單步步過 (抛出例外)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="511"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="512"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="443"/>
       <source>Step over (swallow exception)</source>
       <translation>單步步過 (忽略例外)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="512"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="513"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="444"/>
       <source>Step over (source)</source>
       <translation>單步步過 (source)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="513"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="514"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="445"/>
       <source>Execute till return</source>
       <translation>執行到返回</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="514"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="515"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="446"/>
       <source>Execute till return (pass exception)</source>
       <translation>執行到返回 (拋出例外)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="515"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="516"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="447"/>
       <source>Run to user code</source>
       <translation>執行到使用者代碼</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="516"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="517"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="448"/>
       <source>Skip next instruction</source>
       <translation>跳過下一行指令</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="517"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="518"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="449"/>
       <source>Command</source>
       <translation>命令</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="518"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="519"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="450"/>
       <source>Trace into...</source>
       <translation>跟蹤步入</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="519"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="520"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="451"/>
       <source>Trace over...</source>
       <translation>跟蹤步過</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="520"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="521"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="522"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="452"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="461"/>
       <source>Trace coverage</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="520"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="521"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="452"/>
       <source>Bit</source>
       <translation>位元</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="521"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="522"/>
       <source>None</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="522"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="523"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="453"/>
       <source>Undo instruction</source>
       <translation>撤消指令</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="523"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="524"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="454"/>
       <source>Animate into</source>
       <translation>自動步入</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="524"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="525"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="455"/>
       <source>Animate over</source>
       <translation>自動步過</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="525"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="526"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="456"/>
       <source>Animate command</source>
       <translation>自動執行命令</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="526"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="527"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="457"/>
       <source>Step into until reaching uncovered code</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="527"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="528"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="458"/>
       <source>Step over until reaching uncovered code</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="528"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="529"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="459"/>
       <source>Step into until reaching covered code</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="529"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="530"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="460"/>
       <source>Step over until reaching covered code</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="531"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="532"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="463"/>
       <source>Plugins</source>
       <translation>外掛</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="531"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="532"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="463"/>
       <source>Scylla</source>
       <translation>Scylla</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="533"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="534"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="465"/>
       <source>Favourites</source>
       <translation>最愛</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="533"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="534"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="465"/>
       <source>Manage Favourite Tools</source>
       <translation>管理我的最愛</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="535"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="536"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="537"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="538"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="539"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="540"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="467"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="468"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="469"/>
@@ -5089,43 +5095,43 @@
       <translation>選項</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="535"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="536"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="467"/>
       <source>Preferences</source>
       <translation>偏好設定</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="536"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="537"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="468"/>
       <source>Appearance</source>
       <translation>外觀設定</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="537"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="538"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="469"/>
       <source>Hotkeys</source>
       <translation>熱鍵</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="538"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="539"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="470"/>
       <source>Topmost</source>
       <translation>最上層顯示</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="539"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="540"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="471"/>
       <source>Reload style.css</source>
       <translation>重新載入 style.css</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="541"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="542"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="543"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="544"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="545"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="546"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="547"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="548"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="473"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="474"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="475"/>
@@ -5137,49 +5143,48 @@
       <translation>幫助</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="541"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="542"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="473"/>
       <source>About</source>
       <translation>關於</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="542"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="543"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="474"/>
       <source>Blog</source>
       <translation>網誌</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="543"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="544"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="475"/>
       <source>Donate</source>
       <translation>捐贈</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="544"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="545"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="476"/>
       <source>Calculator</source>
       <translation>計算機</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="545"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="546"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="477"/>
       <source>Report Bug</source>
       <translation>回報 Bug</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="546"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="547"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="478"/>
       <source>Manual</source>
       <translation>使用說明</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="547"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="548"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="479"/>
       <source>Generate Crash Dump</source>
       <translation>產生 Crash Dump</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="549"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="550"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="551"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="552"/>
@@ -5191,7 +5196,7 @@
       <location filename="src/cross/widgets/Configuration.cpp" line="558"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="559"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="560"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="562"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="561"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="563"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="564"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="565"/>
@@ -5326,12 +5331,13 @@
       <location filename="src/cross/widgets/Configuration.cpp" line="694"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="695"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="696"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="698"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="697"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="699"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="700"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="701"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="702"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="703"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="704"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="481"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="482"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="483"/>
@@ -5493,395 +5499,394 @@
       <translation>動作</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="549"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="550"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="481"/>
       <source>Find Strings</source>
       <translation>尋找字串</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="550"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="551"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="482"/>
       <source>Find Strings in Current Module</source>
       <translation>在目前模組中尋找字串</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="551"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="552"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="483"/>
       <source>Find Intermodular Calls</source>
       <translation>搜尋跨模組呼叫</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="552"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="553"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="484"/>
       <source>Toggle Breakpoint</source>
       <translation>切換中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="553"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="554"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="485"/>
       <source>Set Conditional Breakpoint</source>
       <translation>設置條件中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="554"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="555"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="486"/>
       <source>Toggle Bookmark</source>
       <translation>切換書籤</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="555"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="556"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="487"/>
       <source>Delete Breakpoint</source>
       <translation>刪除中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="556"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="557"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="488"/>
       <source>Enable/Disable Breakpoint</source>
       <translation>啟用/停用中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="557"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="558"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="489"/>
       <source>Reset breakpoint hit count</source>
       <translation>重置中斷點命中次數</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="558"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="559"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="490"/>
       <source>Enable all breakpoints</source>
       <translation>啓用所有中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="559"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="560"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="491"/>
       <source>Disable all breakpoints</source>
       <translation>停用所有中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="560"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="561"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="492"/>
       <source>Remove all breakpoints</source>
       <translation>移除所有中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="562"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="563"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="494"/>
       <source>Binary Edit</source>
       <translation>二進位編輯</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="563"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="564"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="495"/>
       <source>Binary Fill</source>
       <translation>二進位填充</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="564"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="565"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="496"/>
       <source>Binary Fill NOPs</source>
       <translation>以 NOPs 填充</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="565"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="566"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="502"/>
       <source>Binary Copy</source>
       <translation>二進位複製</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="566"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="567"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="503"/>
       <source>Binary Paste</source>
       <translation>二進位貼上</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="567"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="568"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="504"/>
       <source>Binary Paste (Ignore Size)</source>
       <translation>二進位貼上 (忽略大小)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="568"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="569"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="505"/>
       <source>Binary Save</source>
       <translation>二進位儲存</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="569"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="570"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="506"/>
       <source>Undo Selection</source>
       <translation>復原選取</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="570"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="571"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="507"/>
       <source>Set Label</source>
       <translation>設置標籤</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="571"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="572"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="508"/>
       <source>Set Label for the Operand</source>
       <translation>給運算元加標籖</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="572"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="573"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="509"/>
       <source>Set Comment</source>
       <translation>設置註解</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="573"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="574"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="510"/>
       <source>Toggle Function</source>
       <translation>切換函數</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="574"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="575"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="511"/>
       <source>Add Loop</source>
       <translation>添加循環邏輯</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="575"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="576"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="512"/>
       <source>Delete Loop</source>
       <translation>刪除循環邏輯</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="576"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="577"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="513"/>
       <source>Toggle Argument</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="577"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="578"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="514"/>
       <source>Assemble</source>
       <translation>組譯</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="578"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="579"/>
       <source>Set EIP/RIP Here</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="579"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="580"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="516"/>
       <source>Goto Origin</source>
       <translation>前往入口點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="580"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="581"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="517"/>
       <source>Goto EBP/RBP</source>
       <translation>跟隨 EBP/RBP</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="581"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="582"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="518"/>
       <source>Goto Previous</source>
       <translation>跳到上一個</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="582"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="583"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="519"/>
       <source>Goto Next</source>
       <translation>跳到下一個</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="583"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="584"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="520"/>
       <source>Goto Expression</source>
       <translation>轉到運算式</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="584"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="585"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="521"/>
       <source>Goto Start of Page</source>
       <translation>轉到頁首</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="585"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="586"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="522"/>
       <source>Goto End of Page</source>
       <translation>轉到頁尾</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="586"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="587"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="523"/>
       <source>Goto Start of Function</source>
       <translation>轉到函數起始</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="587"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="588"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="524"/>
       <source>Goto End of Function</source>
       <translation>轉到函數未尾</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="588"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="589"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="525"/>
       <source>Goto File Offset</source>
       <translation>轉到檔案偏移量</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="589"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="590"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="526"/>
       <source>Find References to Selected Address</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="590"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="591"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="527"/>
       <source>Find Pattern</source>
       <translation>搜尋匹配特徵</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="591"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="592"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="528"/>
       <source>Find Pattern in Current Module</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="592"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="593"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="529"/>
       <source>Find Names in Current Module</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="593"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="594"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="530"/>
       <source>Find References</source>
       <translation>尋找參考</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="594"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="595"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="531"/>
       <source>xrefs...</source>
       <translation>交叉引用...</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="595"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="596"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="532"/>
       <source>Analyze Single Function</source>
       <translation>分析單一函數</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="596"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="597"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="533"/>
       <source>Analyze Module</source>
       <translation>分析模組</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="597"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="598"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="534"/>
       <source>Help on Mnemonic</source>
       <translation>指令說明</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="598"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="599"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="535"/>
       <source>Toggle Mnemonic Brief</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="599"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="600"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="536"/>
       <source>Highlighting Mode</source>
       <translation>突顯模式</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="600"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="601"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="537"/>
       <source>Enable/Disable Branch Destination Preview</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="601"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="602"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="538"/>
       <source>Find</source>
       <translation>尋找</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="602"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="603"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="539"/>
       <source>Find in Current Module</source>
       <translation>在目前模組中尋找</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="603"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="604"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="540"/>
       <source>Enable/Disable Logging</source>
       <translation>啟用/禁用日誌記錄</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="604"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="605"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="541"/>
       <source>Allocate Memory</source>
       <translation>分配記憶體</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="605"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="606"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="542"/>
       <source>Free Memory</source>
       <translation>可用記憶體</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="606"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="607"/>
       <source>Sync With Expression</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="607"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="608"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="544"/>
       <source>Copy All Registers</source>
       <translation>複製所有暫存器</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="608"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="609"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="545"/>
       <source>Mark As User Module</source>
       <translation>標示為使用者模組</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="609"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="610"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="546"/>
       <source>Mark As System Module</source>
       <translation>標示為系統模組</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="610"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="611"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="547"/>
       <source>Mark As Party</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="611"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="612"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="548"/>
       <source>Set Hardware Breakpoint (Execute)</source>
       <translation>設定硬體中斷點 (執行)</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="612"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="613"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="549"/>
       <source>Remove Hardware Breakpoint</source>
       <translation>移除硬體中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="613"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="614"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="550"/>
       <source>Remove Type Analysis From Module</source>
       <translation>從模組中移除類型分析</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="614"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="615"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="551"/>
       <source>Remove Type Analysis From Selection</source>
       <translation>從選取範圍中移除類型分析</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="615"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="616"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="617"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="618"/>
@@ -5897,6 +5902,7 @@
       <location filename="src/cross/widgets/Configuration.cpp" line="628"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="629"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="630"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="631"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="552"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="553"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="554"/>
@@ -5918,135 +5924,134 @@
       <translation>將選取內容視為</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="615"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="631"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="616"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="632"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="552"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="569"/>
       <source>Code</source>
       <translation>代碼</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="616"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="632"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="617"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="633"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="553"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="570"/>
       <source>Byte</source>
       <translation>位元組</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="617"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="633"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="618"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="634"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="554"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="571"/>
       <source>Word</source>
       <translation>字組</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="618"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="634"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="619"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="635"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="555"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="572"/>
       <source>Dword</source>
       <translation>Dword</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="619"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="635"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="620"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="636"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="556"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="573"/>
       <source>Fword</source>
       <translation>Fword</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="620"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="636"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="621"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="637"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="557"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="574"/>
       <source>Qword</source>
       <translation>Qword</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="621"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="637"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="622"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="638"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="558"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="575"/>
       <source>Tbyte</source>
       <translation>Tbyte</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="622"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="638"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="623"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="639"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="559"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="576"/>
       <source>Oword</source>
       <translation>Oword</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="623"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="639"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="624"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="640"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="560"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="577"/>
       <source>Float</source>
       <translation>Float</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="624"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="640"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="625"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="641"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="561"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="578"/>
       <source>Double</source>
       <translation>Double</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="625"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="641"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="626"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="642"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="562"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="579"/>
       <source>LongDouble</source>
       <translation>LongDouble</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="626"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="642"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="627"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="643"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="563"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="580"/>
       <source>ASCII</source>
       <translation>ASCII</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="627"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="643"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="628"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="644"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="564"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="581"/>
       <source>UNICODE</source>
       <translation>UNICODE</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="628"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="644"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="629"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="645"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="565"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="582"/>
       <source>MMWord</source>
       <translation>MMWord</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="629"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="645"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="630"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="646"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="566"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="583"/>
       <source>XMMWord</source>
       <translation>XMMWord</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="630"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="646"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="631"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="647"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="567"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="584"/>
       <source>YMMWord</source>
       <translation>YMMWord</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="631"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="632"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="633"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="634"/>
@@ -6062,6 +6067,7 @@
       <location filename="src/cross/widgets/Configuration.cpp" line="644"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="645"/>
       <location filename="src/cross/widgets/Configuration.cpp" line="646"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="647"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="569"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="570"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="571"/>
@@ -6083,347 +6089,347 @@
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="647"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="648"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="586"/>
       <source>Toggle Register Value</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="648"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="649"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="587"/>
       <source>Clear</source>
       <translation>清除</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="649"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="650"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="588"/>
       <source>Copy</source>
       <translation>複製</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="650"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="651"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="590"/>
       <source>Copy Address</source>
       <translation>複製位置</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="651"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="652"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="591"/>
       <source>Copy RVA</source>
       <translation>複製 RVA</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="652"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="653"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="592"/>
       <source>Copy Symbol</source>
       <translation>複製符號</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="653"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="654"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="593"/>
       <source>Copy Line</source>
       <translation>複製行</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="654"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="655"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="594"/>
       <source>Copy Disassembly</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="655"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="656"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="595"/>
       <source>Load Script</source>
       <translation>載入腳本</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="656"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="657"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="596"/>
       <source>Reload Script</source>
       <translation>重新載入腳本</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="657"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="658"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="597"/>
       <source>Unload Script</source>
       <translation>關閉腳本</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="658"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="659"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="598"/>
       <source>Edit Script</source>
       <translation>編輯腳本</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="659"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="660"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="599"/>
       <source>Run Script</source>
       <translation>執行腳本</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="660"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="661"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="600"/>
       <source>Toggle Script Breakpoint</source>
       <translation>切換腳本中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="661"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="662"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="601"/>
       <source>Run Script to Cursor</source>
       <translation>執行腳本到游標處</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="662"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="663"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="602"/>
       <source>Step Script</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="663"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="664"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="603"/>
       <source>Abort Script</source>
       <translation>中止腳本</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="664"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="665"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="604"/>
       <source>Execute Script Command</source>
       <translation>執行腳本命令</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="665"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="666"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="605"/>
       <source>Refresh</source>
       <translation>重新整理</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="667"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="668"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="607"/>
       <source>Zoom to cursor</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="668"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="669"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="608"/>
       <source>Fit To Window</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="669"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="670"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="609"/>
       <source>Follow in disassembler</source>
       <translation>在反組譯視窗中跟隨</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="670"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="671"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="611"/>
       <source>Save as image</source>
       <translation>另存為圖像</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="671"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="672"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="612"/>
       <source>Toggle overview</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="672"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="673"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="613"/>
       <source>Toggle summary</source>
       <translation>切換摘要</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="673"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="674"/>
       <source>Toggle sync with EIP/RIP</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="674"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="675"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="614"/>
       <source>Increment x87 Stack</source>
       <translation>遞增 x87 堆疊</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="675"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="676"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="615"/>
       <source>Decrement x87 Stack</source>
       <translation>递减x87堆疊</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="676"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="677"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="616"/>
       <source>Redirect Log</source>
       <translation>日誌重新導向</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="677"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="678"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="617"/>
       <source>Browse in Explorer</source>
       <translation>在檔案總管中檢視</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="678"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="679"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="618"/>
       <source>Download Symbols for This Module</source>
       <translation>下載此模組的符號</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="679"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="680"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="619"/>
       <source>Download Symbols for All Modules</source>
       <translation>下載所有模組的符號</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="680"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="681"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="620"/>
       <source>Create New Thread Here</source>
       <translation>於此處建立新執行緒</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="681"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="682"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="621"/>
       <source>Open Source File</source>
       <translation>開啟原始碼</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="682"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="683"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="622"/>
       <source>Follow in Memory Map</source>
       <translation>在記憶體映射中跟隨</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="683"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="684"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="623"/>
       <source>Follow in Stack</source>
       <translation>在堆疊中跟隨</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="684"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="685"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="624"/>
       <source>Follow in Disassembler</source>
       <translation>在反組譯視窗中跟隨</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="685"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="686"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="625"/>
       <source>Follow DWORD/QWORD in Disassembler</source>
       <translation>在反組譯視窗中跟隨 DWORD/QWORD</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="686"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="687"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="626"/>
       <source>Follow DWORD/QWORD in Dump</source>
       <translation>在資料視窗中跟隨 DWORD/QWORD</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="687"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="688"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="628"/>
       <source>Freeze the stack</source>
       <translation>鎖定堆疊</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="688"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="689"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="629"/>
       <source>Go to Base of Stack Frame</source>
       <translation>轉到堆疊幀的底部</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="689"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="690"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="630"/>
       <source>Go to Previous Stack Frame</source>
       <translation>轉到上一堆疊幀</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="690"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="691"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="631"/>
       <source>Go to Next Stack Frame</source>
       <translation>轉到下一堆疊幀</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="691"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="692"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="632"/>
       <source>Go to Previous Reference</source>
       <translation>轉到前一引用</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="692"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="693"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="633"/>
       <source>Go to Next Reference</source>
       <translation>轉到後一引用</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="693"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="694"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="634"/>
       <source>Modify value</source>
       <translation>修改值</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="694"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="695"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="635"/>
       <source>Watch DWORD/QWORD</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="695"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="696"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="636"/>
       <source>Copy File Offset</source>
       <translation>複製檔案偏移量</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="696"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="697"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="637"/>
       <source>Start/Stop trace recording</source>
       <translation>開始/停止追隨錄製</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="698"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="699"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="639"/>
       <source>Copy -&gt; Cropped Table</source>
       <translation>複製 -&gt; 截斷的表格</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="699"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="700"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="640"/>
       <source>Copy -&gt; Table</source>
       <translation>複製 -&gt; 整個表格</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="700"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="701"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="641"/>
       <source>Copy -&gt; Line, To Log</source>
       <translation>複製 -&gt; 行，到日誌</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="701"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="702"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="642"/>
       <source>Copy -&gt; Cropped Table, To Log</source>
       <translation>複製 -&gt; 截斷的表格，到日誌</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="702"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="703"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="643"/>
       <source>Copy -&gt; Table, To Log</source>
       <translation>複製 -&gt; 整個表格，到日誌</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="703"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="704"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="644"/>
       <source>Copy -&gt; Export Table</source>
       <translation>複製 -&gt; 滙出表格</translation>
     </message>
     <message>
-      <location filename="src/cross/widgets/Configuration.cpp" line="888"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="904"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="913"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="932"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="941"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="956"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="965"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="984"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="993"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="1007"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="1021"/>
-      <location filename="src/cross/widgets/Configuration.cpp" line="1039"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="889"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="905"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="914"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="933"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="942"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="957"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="966"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="985"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="994"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="1008"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="1022"/>
+      <location filename="src/cross/widgets/Configuration.cpp" line="1040"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="820"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="836"/>
       <location filename="src/gui/Src/Utils/Configuration.cpp" line="845"/>
@@ -11429,111 +11435,111 @@ Do you want me to fix this?</source>
   <context>
     <name>DbgAdapter</name>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="22"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="23"/>
       <source>Failed to write file "%1": %2</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="434"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="462"/>
       <source>enable</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="434"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="462"/>
       <source>disable</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="439"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="497"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="467"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="525"/>
       <source>enabled</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="439"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="497"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="467"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="525"/>
       <source>disabled</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="575"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="610"/>
       <source>Thread switched</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="597"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="632"/>
       <source>suspend</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="597"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="632"/>
       <source>resume</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="600"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="615"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="635"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="650"/>
       <source>suspended</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="600"/>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="615"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="635"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="650"/>
       <source>resumed</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="817"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="879"/>
       <source>Memory dump cancelled</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="828"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="889"/>
       <source>Failed to read memory at %1</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="859"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="916"/>
       <source>Failed to read (all) memory...</source>
       <translation>讀取（全部）記憶體失敗...</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="860"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="917"/>
       <source>%1[%2] written to "%3" !</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="923"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="983"/>
       <source>System breakpoint</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="929"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="989"/>
       <source>Attached to process!</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="932"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="992"/>
       <source>Attached</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="949"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="1009"/>
       <source>The debuggee replaced its image with execve</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="965"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="1027"/>
       <source>Detached!</source>
       <translation>已脫離！</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="994"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="1053"/>
       <source>Step</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="1000"/>
+      <location filename="src/cross/debugger/core/DbgAdapter.cpp" line="1059"/>
       <source>Paused</source>
       <translation>暫停</translation>
     </message>
@@ -12452,31 +12458,31 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="26"/>
-      <source>Hex address or register expression (e.g. rip, rsp+8, 0x401000)</source>
+      <source>Symbol, register, or hex expression (e.g. main, libc:printf, rip, rsp+8, 0x401000)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="112"/>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="116"/>
       <source>&lt;font color='#FF5555'&gt;&lt;b&gt;Not debugging...&lt;/b&gt;&lt;/font&gt;</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="119"/>
-      <source>Enter a hex address or register expression (e.g. &lt;code&gt;rip&lt;/code&gt;, &lt;code&gt;rsp+8&lt;/code&gt;).</source>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="123"/>
+      <source>Enter a symbol, register, or hex expression (e.g. &lt;code&gt;main&lt;/code&gt;, &lt;code&gt;libc:printf&lt;/code&gt;, &lt;code&gt;rip&lt;/code&gt;, &lt;code&gt;rsp+8&lt;/code&gt;).</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="131"/>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="132"/>
       <source>&lt;font color='#FF5555'&gt;&lt;b&gt;Invalid expression...&lt;/b&gt;&lt;/font&gt;</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="139"/>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="140"/>
       <source>&lt;font color='#FF5555'&gt;&lt;b&gt;Invalid memory address: &lt;/b&gt;&lt;/font&gt;%1</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="149"/>
+      <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="169"/>
       <source>&lt;font color='#00DD00'&gt;&lt;b&gt;Correct expression! -&amp;gt; &lt;/b&gt;&lt;/font&gt;%1</source>
       <translation type="unfinished"/>
     </message>
@@ -13390,7 +13396,7 @@ Do you want to continue rendering this graph?</source>
       <location filename="src/cross/minidump/MainWindow.ui" line="38"/>
       <location filename="src/cross/remote_table/MainWindow.ui" line="38"/>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="34"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="349"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="339"/>
       <source>&amp;File</source>
       <translation>檔案(&amp;F)</translation>
     </message>
@@ -13431,13 +13437,13 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="75"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="356"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="346"/>
       <source>&amp;View</source>
       <translation>檢視(&amp;V)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="109"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="383"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="364"/>
       <source>&amp;Debug</source>
       <translation>除錯(&amp;D)</translation>
     </message>
@@ -13448,7 +13454,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="153"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="401"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="382"/>
       <source>&amp;Help</source>
       <translation>幫助(&amp;H)</translation>
     </message>
@@ -13462,7 +13468,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="178"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="397"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="378"/>
       <source>&amp;Options</source>
       <translation>選項(&amp;O)</translation>
     </message>
@@ -13509,7 +13515,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="334"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="354"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="344"/>
       <source>E&amp;xit</source>
       <translation>離開(&amp;x)</translation>
     </message>
@@ -13520,7 +13526,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="346"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="311"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="301"/>
       <source>&amp;Run</source>
       <translation>執行(&amp;R)</translation>
     </message>
@@ -13531,7 +13537,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="358"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="316"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="306"/>
       <source>&amp;Pause</source>
       <translation>暫停(&amp;P)</translation>
     </message>
@@ -13552,7 +13558,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="382"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="306"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="296"/>
       <source>&amp;Close</source>
       <translation>關閉(&amp;C)</translation>
     </message>
@@ -13603,7 +13609,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="442"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="372"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="360"/>
       <source>&amp;Memory Map</source>
       <translation>記憶體映射(&amp;M)</translation>
     </message>
@@ -13624,7 +13630,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="466"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="402"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="383"/>
       <source>&amp;About</source>
       <translation>關於(&amp;A)</translation>
     </message>
@@ -13640,7 +13646,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="487"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="367"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="359"/>
       <source>&amp;Breakpoints</source>
       <translation>中斷點(&amp;B)</translation>
     </message>
@@ -13718,7 +13724,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="574"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="435"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="416"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="204"/>
       <source>CPU</source>
       <translation>CPU</translation>
@@ -13761,14 +13767,14 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="616"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="377"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="362"/>
       <source>&amp;Threads</source>
       <translation>執行緒(&amp;T)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="619"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="469"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="470"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="442"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="443"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="220"/>
       <source>Threads</source>
       <translation>執行緒</translation>
@@ -13780,7 +13786,7 @@ Do you want to continue rendering this graph?</source>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.ui" line="631"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="398"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="379"/>
       <source>&amp;Preferences</source>
       <translation>偏好設定(&amp;P)</translation>
     </message>
@@ -14551,266 +14557,276 @@ Do you want to continue rendering this graph?</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="93"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="98"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="477"/>
       <source>Ready</source>
       <translation>已就緒</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="145"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="147"/>
       <source>[x64dbg] Still releasing the previous debuggee, try again in a moment</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="163"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="165"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="801"/>
       <source>Remember my choice</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="166"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="168"/>
       <source>Already debugging</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="167"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="169"/>
       <source>You are already debugging a process. What would you like to do with the current process?</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="169"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="171"/>
       <source>&amp;Terminate</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="170"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="297"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="172"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="287"/>
       <source>&amp;Detach</source>
       <translation>分離(&amp;D)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="171"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="173"/>
       <source>&amp;Cancel</source>
       <translation>取消(&amp;C)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="242"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="231"/>
       <source>[x64dbg] The debug thread is still releasing the debuggee</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="288"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="278"/>
       <source>&amp;Open...</source>
       <translation>開啟(&amp;O)...</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="290"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="280"/>
       <source>Open (Ctrl+O)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="293"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="283"/>
       <source>&amp;Attach...</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="301"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="291"/>
       <source>&amp;Restart</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="303"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="293"/>
       <source>Restart (Ctrl+F2)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="308"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="298"/>
       <source>Close (Alt+F2)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="313"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="303"/>
       <source>Run (F9)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="318"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="308"/>
       <source>Pause (F12)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="321"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="311"/>
       <source>Step &amp;Into</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="323"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="313"/>
       <source>Step Into (F7)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="326"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="316"/>
       <source>Step &amp;Over</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="328"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="318"/>
       <source>Step Over (F8)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="331"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="321"/>
       <source>Toggle &amp;Breakpoint</source>
       <translation>切換中斷點(&amp;B)</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="336"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="326"/>
       <source>&amp;Go to Expression...</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="341"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="331"/>
       <source>Go to &amp;Origin (RIP)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="362"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="358"/>
       <source>&amp;Log</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="404"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="361"/>
+      <source>&amp;Symbols</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="385"/>
       <source>&amp;Release Notes</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="406"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="387"/>
       <source>About &amp;Qt</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="411"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="392"/>
       <source>Main Toolbar</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="438"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="440"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="419"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="421"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="155"/>
       <source>Log</source>
       <translation>日誌</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="443"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="444"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="424"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="425"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="174"/>
       <source>Breakpoints</source>
       <translation>中斷點</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="451"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="452"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="429"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="430"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="182"/>
       <source>Memory Map</source>
       <translation>記憶體映射</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="479"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="436"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="437"/>
+      <location filename="src/gui/Src/Gui/MainWindow.cpp" line="162"/>
+      <source>Symbols</source>
+      <translation>符號</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="452"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="2023"/>
       <source>Disassembly</source>
       <translation>反組譯</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="481"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="454"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="2026"/>
       <source>Dump</source>
       <translation>資料視窗</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="483"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="456"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="2029"/>
       <source>Stack</source>
       <translation>堆疊</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="497"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="470"/>
       <source>Hex</source>
       <translation>十六進位</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="505"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="478"/>
       <source>ASCII</source>
       <translation>ASCII</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="609"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="572"/>
       <source>Open ELF Binary</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="609"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="572"/>
       <source>All Files (*)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="637"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="600"/>
       <source>Stopped</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="652"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="615"/>
       <source>PID %1</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="663"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="626"/>
       <source>Not debugging anything</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="690"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="797"/>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="811"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="648"/>
       <source>Running</source>
       <translation>執行</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="707"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="674"/>
       <source>Process terminated by signal %1</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="710"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="677"/>
       <source>Process exited with code %1</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="715"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="682"/>
       <source>Detached</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="774"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="742"/>
       <source>Cannot start debugging</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="841"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="797"/>
       <source>Enter expression to follow in Dump...</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="846"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="802"/>
       <source>Enter expression to follow in Stack...</source>
       <translation>輸入要在堆疊中轉到的運算式……</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="851"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="807"/>
       <source>Enter expression to follow...</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="921"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="870"/>
       <location filename="src/cross/hex_viewer/MainWindow.cpp" line="46"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1237"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1298"/>
@@ -14820,18 +14836,18 @@ Do you want to continue rendering this graph?</source>
       <translation>錯誤</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="922"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="871"/>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="1238"/>
       <source>Release notes are not available, see &lt;a href="%1"&gt;%2&lt;/a&gt; for the latest updates.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="965"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="914"/>
       <source>&lt;p&gt;&lt;b&gt;Website:&lt;/b&gt;&lt;br&gt;&lt;a href="https://x64dbg.com"&gt;https://x64dbg.com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Version:&lt;/b&gt;&lt;br&gt;%1&lt;/p&gt;&lt;p&gt;&lt;b&gt;Icons:&lt;/b&gt;&lt;br&gt;&lt;a href="https://p.yusukekamiyamane.com"&gt;Yusuke Kamiyamane&lt;/a&gt;&lt;br&gt;&lt;a href="https://github.com/mrfearless"&gt;mrfearless&lt;/a&gt;&lt;/p&gt;</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="974"/>
+      <location filename="src/cross/debugger/gui/MainWindow.cpp" line="923"/>
       <source>About x64dbg</source>
       <translation>關於 x64dbg</translation>
     </message>
@@ -14844,11 +14860,6 @@ Do you want to continue rendering this graph?</source>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="137"/>
       <source>%1 [Elevated]</source>
       <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/MainWindow.cpp" line="162"/>
-      <source>Symbols</source>
-      <translation>符號</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MainWindow.cpp" line="193"/>
@@ -15304,51 +15315,21 @@ Make sure to fill in as much information as possible.</source>
       <translation>目前保護</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="143"/>
-      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="57"/>
-      <source>Follow in &amp;Disassembler</source>
-      <translation>在反組譯視窗中跟隨(&amp;D)</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="144"/>
-      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="53"/>
-      <source>&amp;Follow in Dump</source>
-      <translation>在資料視窗中跟隨(&amp;F)</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="145"/>
-      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="173"/>
-      <source>&amp;Dump Memory to File</source>
-      <translation>儲存記憶體到檔案(&amp;D)</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="148"/>
-      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="148"/>
-      <source>Go to</source>
-      <translation>前往</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="151"/>
-      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="290"/>
-      <source>&amp;Copy</source>
-      <translation>複製(&amp;C)</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="239"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="233"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="482"/>
       <source>User</source>
       <translation>使用者模組</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="240"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="234"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="483"/>
       <source>System</source>
       <translation>系統模組</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="267"/>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="342"/>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="401"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="261"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="336"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="395"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="663"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="671"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="739"/>
@@ -15357,50 +15338,80 @@ Make sure to fill in as much information as possible.</source>
       <translation>錯誤</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="267"/>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="401"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="261"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="395"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="791"/>
       <source>Address %0 not found in memory map...</source>
       <translation>無法在記憶體映射中找到位址 %0...</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="342"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="336"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="739"/>
       <source>Dumping non-consecutive memory ranges is not supported!</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="355"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="349"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="749"/>
       <source>Save Memory Region</source>
       <translation>儲存記憶體區塊</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="355"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="349"/>
       <source>Binary files (*.bin);;All files (*)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="359"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="353"/>
       <source>Dumping memory...</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="359"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="353"/>
       <source>Cancel</source>
       <translation>取消</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="440"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="434"/>
+      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="57"/>
+      <source>Follow in &amp;Disassembler</source>
+      <translation>在反組譯視窗中跟隨(&amp;D)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="435"/>
+      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="53"/>
+      <source>&amp;Follow in Dump</source>
+      <translation>在資料視窗中跟隨(&amp;F)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="436"/>
+      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="173"/>
+      <source>&amp;Dump Memory to File</source>
+      <translation>儲存記憶體到檔案(&amp;D)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="438"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="404"/>
       <source>Section &amp;view</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="440"/>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="438"/>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="408"/>
       <source>Region &amp;view</source>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="441"/>
+      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="148"/>
+      <source>Go to</source>
+      <translation>前往</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/MemoryMapView.cpp" line="443"/>
+      <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="290"/>
+      <source>&amp;Copy</source>
+      <translation>複製(&amp;C)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/MemoryMapView.cpp" line="32"/>
@@ -17115,7 +17126,7 @@ The TEB can be used to get a lot of information on the process without calling W
     <name>SettingsDialog</name>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.ui" line="20"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="63"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="64"/>
       <source>Preferences</source>
       <translation>偏好設定</translation>
     </message>
@@ -17422,7 +17433,7 @@ The TEB can be used to get a lot of information on the process without calling W
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.ui" line="624"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="696"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="633"/>
       <source>Do not break</source>
       <translation type="unfinished"/>
     </message>
@@ -17463,7 +17474,7 @@ The TEB can be used to get a lot of information on the process without calling W
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.ui" line="704"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="178"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="190"/>
       <source>Tab between mnemonic and arguments</source>
       <translation type="unfinished"/>
     </message>
@@ -17504,7 +17515,7 @@ The TEB can be used to get a lot of information on the process without calling W
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SettingsDialog.ui" line="760"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="202"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="209"/>
       <source>Permanent highlighting mode</source>
       <translation>一直啟用突顯模式</translation>
     </message>
@@ -17724,240 +17735,250 @@ The TEB can be used to get a lot of information on the process without calling W
       <translation>取消</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="69"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="70"/>
       <source>Signals</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="70"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="71"/>
       <source>Disassembler</source>
       <translation>反組譯</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="71"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="72"/>
       <source>General</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="113"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="114"/>
       <source>Filter by number, name, or description...</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="118"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="119"/>
       <source>Modified only</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="121"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="524"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="122"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="486"/>
       <source>Last signal</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="125"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="126"/>
       <source>Reset defaults</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="136"/>
       <source>#</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="136"/>
       <source>Signal</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="136"/>
       <source>Description</source>
       <translation>說明</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="695"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="136"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="632"/>
       <source>Break</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="698"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="136"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="635"/>
       <source>Log</source>
       <translation>日誌</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="135"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="136"/>
       <source>Pass</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="157"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="158"/>
       <source>Synchronous faults (SIGSEGV, SIGBUS, SIGILL, SIGFPE) are still passed to the debuggee when Break is unchecked.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="174"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="185"/>
       <source>Formatting</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="175"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="187"/>
       <source>Uppercase disassembly</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="176"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="188"/>
       <source>Spaces after argument commas</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="177"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="189"/>
       <source>Spaces inside memory brackets</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="179"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="191"/>
       <source>Hide pointer sizes (qword ptr, etc.)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="180"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="192"/>
       <source>Hide default segment prefixes</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="183"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="195"/>
       <source>None (FF)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="184"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="196"/>
       <source>C (0xFF)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="185"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="197"/>
       <source>MASM (FFh)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="189"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="203"/>
       <source>Value notation:</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="200"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="206"/>
       <source>Interaction</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="201"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="208"/>
       <source>Do not highlight operands</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="203"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="210"/>
       <source>Disable branch disassembly preview popup</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="233"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="223"/>
       <source>Session</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="235"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="227"/>
       <source>Ask whether to terminate or detach when switching or closing a debuggee</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="237"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="231"/>
       <source>Detach instead of terminating launched processes when confirmation is disabled</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="249"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="238"/>
       <source>Memory Map</source>
       <translation>記憶體映射</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="250"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="240"/>
       <source>Show region view instead of section view</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="256"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="242"/>
+      <source>Symbols</source>
+      <translation>符號</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="244"/>
+      <source>Undecorate C++ symbol names</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="246"/>
       <source>Settings File</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="260"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="250"/>
       <source>INI path:</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="389"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="351"/>
       <source>Cannot save settings</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="390"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="352"/>
       <source>Failed to write settings to "%1".</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="402"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="364"/>
       <source>Cannot be caught, blocked, or filtered by the debugger</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="403"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="365"/>
       <source>When Break is unchecked, hardware faults are still passed to the debuggee</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="489"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="451"/>
       <source>All signals are using default filters.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="491"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="453"/>
       <source>%1 signal(s) modified from defaults. Right-click selected rows for bulk changes.</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="524"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="486"/>
       <source>Last: %1</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="527"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="489"/>
       <source>Jump to the last signal that stopped the debugger (%1)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="528"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="490"/>
       <source>No signal has stopped the debugger yet</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="699"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="636"/>
       <source>Do not log</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="701"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="638"/>
       <source>Pass to debuggee</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="702"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="639"/>
       <source>Swallow (handled by debugger)</source>
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="704"/>
+      <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="641"/>
       <source>Reset selected to defaults</source>
       <translation type="unfinished"/>
     </message>
@@ -18034,6 +18055,179 @@ The TEB can be used to get a lot of information on the process without calling W
       <location filename="src/gui/Src/Gui/ShortcutsDialog.cpp" line="179"/>
       <source>Settings saved!</source>
       <translation>設定已儲存!</translation>
+    </message>
+  </context>
+  <context>
+    <name>SignalInfo</name>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="40"/>
+      <source>Hangup</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="41"/>
+      <source>Interrupt</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="42"/>
+      <source>Quit</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="43"/>
+      <source>Illegal instruction</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="44"/>
+      <source>Trace/breakpoint trap</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="45"/>
+      <source>Aborted</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="46"/>
+      <source>Bus error</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="47"/>
+      <source>Floating-point exception</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="48"/>
+      <source>Killed (cannot be filtered)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="49"/>
+      <source>User-defined signal 1</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="50"/>
+      <source>Segmentation fault</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="51"/>
+      <source>User-defined signal 2</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="52"/>
+      <source>Broken pipe</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="53"/>
+      <source>Alarm clock</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="54"/>
+      <source>Terminated</source>
+      <translation>已終止</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="56"/>
+      <source>Stack fault</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="58"/>
+      <source>Child status changed</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="59"/>
+      <source>Continued</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="60"/>
+      <source>Stopped (cannot be filtered)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="61"/>
+      <source>Stopped (terminal)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="62"/>
+      <source>Stopped (tty input)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="63"/>
+      <source>Stopped (tty output)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="64"/>
+      <source>Urgent I/O condition</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="65"/>
+      <source>CPU time limit exceeded</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="66"/>
+      <source>File size limit exceeded</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="67"/>
+      <source>Virtual timer expired</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="68"/>
+      <source>Profiling timer expired</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="69"/>
+      <source>Window size changed</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="70"/>
+      <source>I/O possible</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="72"/>
+      <source>Power failure</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="74"/>
+      <source>Bad system call</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="109"/>
+      <source>C library internal signal</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="111"/>
+      <source>Real-time signal (quiet by default; reserved by musl)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/core/SignalInfo.cpp" line="113"/>
+      <source>Real-time signal</source>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -18379,50 +18573,138 @@ The TEB can be used to get a lot of information on the process without calling W
       <translation>表單</translation>
     </message>
     <message>
-      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="179"/>
-      <source>Symbols</source>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="229"/>
+      <source>Function</source>
+      <translation>函數</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="231"/>
+      <source>Object</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="233"/>
+      <source>PLT</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="235"/>
+      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="537"/>
+      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="624"/>
+      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="784"/>
+      <source>Import</source>
+      <translation>導入</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="238"/>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="350"/>
+      <source>Symbol</source>
       <translation>符號</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="324"/>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="188"/>
       <source>Modules</source>
       <translation>模組</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="332"/>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="193"/>
       <source>Base</source>
       <translation>基址</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="333"/>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="194"/>
       <source>Module</source>
       <translation>模組</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="334"/>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="195"/>
       <source>Party</source>
       <translation type="unfinished"/>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="335"/>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="341"/>
+      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="179"/>
+      <source>Symbols</source>
+      <translation>符號</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="336"/>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="196"/>
       <source>Path</source>
       <translation>路徑</translation>
     </message>
     <message>
-      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="197"/>
-      <source>Status</source>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="348"/>
+      <source>Address</source>
+      <translation>位址</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="349"/>
+      <source>Type</source>
+      <translation>類型</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="351"/>
+      <source>Decorated</source>
       <translation type="unfinished"/>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="412"/>
+      <source>Follow in &amp;Memory Map</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="418"/>
+      <source>Toggle &amp;Breakpoint</source>
+      <translation>切換中斷點(&amp;B)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="537"/>
+      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="508"/>
+      <source>User</source>
+      <translation>使用者模組</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="538"/>
+      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="512"/>
+      <source>System</source>
+      <translation>系統模組</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="765"/>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="779"/>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="307"/>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="332"/>
       <source>&amp;Follow in Disassembler</source>
       <translation>在反組譯視窗中跟隨(&amp;F)</translation>
     </message>
     <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="766"/>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="780"/>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="310"/>
       <source>Follow in &amp;Dump</source>
       <translation>在資料視窗中跟隨(&amp;D)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="769"/>
+      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="358"/>
+      <source>Copy File &amp;Path</source>
+      <translation>複製檔案路徑(&amp;P)</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/SymbolView.cpp" line="782"/>
+      <source>Follow &amp;Imported Address</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="197"/>
+      <source>Status</source>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="313"/>
@@ -18465,11 +18747,6 @@ The TEB can be used to get a lot of information on the process without calling W
       <translation>下載所有模組的符號(&amp;A)</translation>
     </message>
     <message>
-      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="358"/>
-      <source>Copy File &amp;Path</source>
-      <translation>複製檔案路徑(&amp;P)</translation>
-    </message>
-    <message>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="364"/>
       <source>Browse in Explorer</source>
       <translation>在檔案總管中檢視</translation>
@@ -18500,26 +18777,9 @@ The TEB can be used to get a lot of information on the process without calling W
       <translation type="unfinished"/>
     </message>
     <message>
-      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="508"/>
-      <source>User</source>
-      <translation>使用者模組</translation>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="512"/>
-      <source>System</source>
-      <translation>系統模組</translation>
-    </message>
-    <message>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="516"/>
       <source>Party: %1</source>
       <translation type="unfinished"/>
-    </message>
-    <message>
-      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="537"/>
-      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="624"/>
-      <location filename="src/gui/Src/Gui/SymbolView.cpp" line="784"/>
-      <source>Import</source>
-      <translation>導入</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="661"/>
@@ -18782,58 +19042,58 @@ This could introduce unexpected behaviour to your debugging session...</source>
       <translation>名稱</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="91"/>
-      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="28"/>
-      <source>Switch Thread</source>
-      <translation>切換執行緒</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="92"/>
-      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="29"/>
-      <source>Suspend Thread</source>
-      <translation>暫停執行緒</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="93"/>
-      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="30"/>
-      <source>Resume Thread</source>
-      <translation>恢復執行緒</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="94"/>
-      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="31"/>
-      <source>Suspend All Threads</source>
-      <translation>暫停所有執行緒</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="95"/>
-      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="32"/>
-      <source>Resume All Threads</source>
-      <translation>恢復所有執行緒</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="97"/>
-      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="37"/>
-      <source>Set Name</source>
-      <translation>設定名稱</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="99"/>
-      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="108"/>
-      <source>&amp;Copy</source>
-      <translation>複製(&amp;C)</translation>
-    </message>
-    <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="134"/>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="123"/>
       <location filename="src/gui/Src/Gui/ThreadView.cpp" line="215"/>
       <source>Main</source>
       <translation>Main</translation>
     </message>
     <message>
-      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="176"/>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="165"/>
       <location filename="src/gui/Src/Gui/ThreadView.cpp" line="417"/>
       <source>Thread name - %1</source>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="190"/>
+      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="28"/>
+      <source>Switch Thread</source>
+      <translation>切換執行緒</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="191"/>
+      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="29"/>
+      <source>Suspend Thread</source>
+      <translation>暫停執行緒</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="192"/>
+      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="30"/>
+      <source>Resume Thread</source>
+      <translation>恢復執行緒</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="193"/>
+      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="31"/>
+      <source>Suspend All Threads</source>
+      <translation>暫停所有執行緒</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="198"/>
+      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="32"/>
+      <source>Resume All Threads</source>
+      <translation>恢復所有執行緒</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="204"/>
+      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="37"/>
+      <source>Set Name</source>
+      <translation>設定名稱</translation>
+    </message>
+    <message>
+      <location filename="src/cross/debugger/gui/ThreadView.cpp" line="206"/>
+      <location filename="src/gui/Src/Gui/ThreadView.cpp" line="108"/>
+      <source>&amp;Copy</source>
+      <translation>複製(&amp;C)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/ThreadView.cpp" line="33"/>
