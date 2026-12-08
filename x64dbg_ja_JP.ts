@@ -1491,17 +1491,17 @@
     <message>
       <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="137"/>
       <source>Enable all (Software)</source>
-      <translation type="unfinished"/>
+      <translation>すべて有効化 (ソフトウェア)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="143"/>
       <source>Disable all (Software)</source>
-      <translation type="unfinished"/>
+      <translation>すべて無効化 (ソフトウェア)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="149"/>
       <source>Remove all (Software)</source>
-      <translation type="unfinished"/>
+      <translation>すべて削除 (ソフトウェア)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/BreakpointsView.cpp" line="159"/>
@@ -12681,7 +12681,7 @@ Do you want to continue rendering this graph?</source>
     <message>
       <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="26"/>
       <source>Symbol, register, or hex expression (e.g. main, libc:printf, rip, rsp+8, 0x401000)</source>
-      <translation type="unfinished"/>
+      <translation>シンボル、レジスタ、または16進数の式 (例: main, libc:printf, rip, rsp+8, 0x401000)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="116"/>
@@ -12691,7 +12691,7 @@ Do you want to continue rendering this graph?</source>
     <message>
       <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="123"/>
       <source>Enter a symbol, register, or hex expression (e.g. &lt;code&gt;main&lt;/code&gt;, &lt;code&gt;libc:printf&lt;/code&gt;, &lt;code&gt;rip&lt;/code&gt;, &lt;code&gt;rsp+8&lt;/code&gt;).</source>
-      <translation type="unfinished"/>
+      <translation>シンボル、レジスタ、または 16進数の式を入力してください (例: &lt;code&gt;main&lt;/code&gt;, &lt;code&gt;libc:printf&lt;/code&gt;, &lt;code&gt;rip&lt;/code&gt;, &lt;code&gt;rsp+8&lt;/code&gt;)。</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/GotoDialog.cpp" line="132"/>
@@ -14914,7 +14914,7 @@ Do you want to continue rendering this graph?</source>
     <message>
       <location filename="src/cross/debugger/gui/MainWindow.cpp" line="361"/>
       <source>&amp;Symbols</source>
-      <translation type="unfinished"/>
+      <translation>シンボル(&amp;S)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/MainWindow.cpp" line="385"/>
@@ -18148,7 +18148,7 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="244"/>
       <source>Undecorate C++ symbol names</source>
-      <translation type="unfinished"/>
+      <translation>C++ シンボル名の装飾を解除する</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SettingsDialog.cpp" line="246"/>
@@ -18305,72 +18305,72 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="40"/>
       <source>Hangup</source>
-      <translation type="unfinished"/>
+      <translation>ハングアップ</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="41"/>
       <source>Interrupt</source>
-      <translation type="unfinished"/>
+      <translation>割り込み</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="42"/>
       <source>Quit</source>
-      <translation type="unfinished"/>
+      <translation>終了</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="43"/>
       <source>Illegal instruction</source>
-      <translation type="unfinished"/>
+      <translation>不正命令</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="44"/>
       <source>Trace/breakpoint trap</source>
-      <translation type="unfinished"/>
+      <translation>トレース/ブレークポイントトラップ</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="45"/>
       <source>Aborted</source>
-      <translation type="unfinished"/>
+      <translation>異常終了</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="46"/>
       <source>Bus error</source>
-      <translation type="unfinished"/>
+      <translation>バスエラー</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="47"/>
       <source>Floating-point exception</source>
-      <translation type="unfinished"/>
+      <translation>浮動小数点例外</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="48"/>
       <source>Killed (cannot be filtered)</source>
-      <translation type="unfinished"/>
+      <translation>強制終了 (フィルター不可)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="49"/>
       <source>User-defined signal 1</source>
-      <translation type="unfinished"/>
+      <translation>ユーザー定義シグナル 1</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="50"/>
       <source>Segmentation fault</source>
-      <translation type="unfinished"/>
+      <translation>セグメンテーション違反</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="51"/>
       <source>User-defined signal 2</source>
-      <translation type="unfinished"/>
+      <translation>ユーザー定義シグナル 2</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="52"/>
       <source>Broken pipe</source>
-      <translation type="unfinished"/>
+      <translation>パイプ破損</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="53"/>
       <source>Alarm clock</source>
-      <translation type="unfinished"/>
+      <translation>アラームクロック</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="54"/>
@@ -18380,97 +18380,97 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="56"/>
       <source>Stack fault</source>
-      <translation type="unfinished"/>
+      <translation>スタックフォールト</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="58"/>
       <source>Child status changed</source>
-      <translation type="unfinished"/>
+      <translation>子プロセスの状態変化</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="59"/>
       <source>Continued</source>
-      <translation type="unfinished"/>
+      <translation>再開</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="60"/>
       <source>Stopped (cannot be filtered)</source>
-      <translation type="unfinished"/>
+      <translation>停止 (フィルター不可)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="61"/>
       <source>Stopped (terminal)</source>
-      <translation type="unfinished"/>
+      <translation>停止 (端末)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="62"/>
       <source>Stopped (tty input)</source>
-      <translation type="unfinished"/>
+      <translation>停止 (tty 入力)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="63"/>
       <source>Stopped (tty output)</source>
-      <translation type="unfinished"/>
+      <translation>停止 (tty 出力)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="64"/>
       <source>Urgent I/O condition</source>
-      <translation type="unfinished"/>
+      <translation>緊急 I/O 状態</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="65"/>
       <source>CPU time limit exceeded</source>
-      <translation type="unfinished"/>
+      <translation>CPU 時間制限超過</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="66"/>
       <source>File size limit exceeded</source>
-      <translation type="unfinished"/>
+      <translation>ファイルサイズ制限超過</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="67"/>
       <source>Virtual timer expired</source>
-      <translation type="unfinished"/>
+      <translation>仮想タイマーが期限切れ</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="68"/>
       <source>Profiling timer expired</source>
-      <translation type="unfinished"/>
+      <translation>プロファイリングタイマーが期限切れ</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="69"/>
       <source>Window size changed</source>
-      <translation type="unfinished"/>
+      <translation>ウィンドウサイズ変更</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="70"/>
       <source>I/O possible</source>
-      <translation type="unfinished"/>
+      <translation>I/O 可能</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="72"/>
       <source>Power failure</source>
-      <translation type="unfinished"/>
+      <translation>電源障害</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="74"/>
       <source>Bad system call</source>
-      <translation type="unfinished"/>
+      <translation>不正なシステムコール</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="109"/>
       <source>C library internal signal</source>
-      <translation type="unfinished"/>
+      <translation>C ライブラリ内部シグナル</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="111"/>
       <source>Real-time signal (quiet by default; reserved by musl)</source>
-      <translation type="unfinished"/>
+      <translation>リアルタイムシグナル (既定では通知なし; musl が予約)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/core/SignalInfo.cpp" line="113"/>
       <source>Real-time signal</source>
-      <translation type="unfinished"/>
+      <translation>リアルタイムシグナル</translation>
     </message>
   </context>
   <context>
@@ -18823,12 +18823,12 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     <message>
       <location filename="src/cross/debugger/gui/SymbolView.cpp" line="231"/>
       <source>Object</source>
-      <translation type="unfinished"/>
+      <translation>オブジェクト</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SymbolView.cpp" line="233"/>
       <source>PLT</source>
-      <translation type="unfinished"/>
+      <translation>PLT</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SymbolView.cpp" line="235"/>
@@ -18894,12 +18894,12 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     <message>
       <location filename="src/cross/debugger/gui/SymbolView.cpp" line="351"/>
       <source>Decorated</source>
-      <translation type="unfinished"/>
+      <translation>装飾名</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SymbolView.cpp" line="412"/>
       <source>Follow in &amp;Memory Map</source>
-      <translation type="unfinished"/>
+      <translation>メモリマップで追跡(&amp;M)</translation>
     </message>
     <message>
       <location filename="src/cross/debugger/gui/SymbolView.cpp" line="418"/>
@@ -18942,7 +18942,7 @@ TEBは、Win32APIを呼び出すことなく、プロセスに関する多くの
     <message>
       <location filename="src/cross/debugger/gui/SymbolView.cpp" line="782"/>
       <source>Follow &amp;Imported Address</source>
-      <translation type="unfinished"/>
+      <translation>インポートアドレスを追跡(&amp;I)</translation>
     </message>
     <message>
       <location filename="src/gui/Src/Gui/SymbolView.cpp" line="197"/>
